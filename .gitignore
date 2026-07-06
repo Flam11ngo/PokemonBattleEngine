@@ -1,0 +1,12 @@
+/build/
+*.exe
+*.o
+*.obj
+node_modules/
+__pycache__/
+*.pyc
+cache/
+logs/
+.vscode/
+.idea/
+.DS_Store
